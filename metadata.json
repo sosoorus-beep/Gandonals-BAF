@@ -1,0 +1,6 @@
+{
+  "name": "Gandonals",
+  "description": "A sleek, role-based Video Management System for Admins and Users with local storage state management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
